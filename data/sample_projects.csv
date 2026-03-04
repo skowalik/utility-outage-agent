@@ -1,0 +1,15 @@
+project_id,project_name,circuit_id,substation,project_type,budget,actual_cost,status,start_date,completion_date,category
+CP-2023-0015,5U Station Transformer Upgrade,5U-8K6,5U,Upgrade,1250000,1180000,Completed,2023-01-15,2023-08-30,Reliability
+CP-2023-0022,Oak Park UG Cable Replacement,5U-8K6,5U,Replacement,850000,720000,Completed,2023-04-01,2023-11-15,Reliability
+CP-2024-0008,4AH-344 Branch Line Reconductoring,4AH-344,4AH,Replacement,450000,0,Planned,2025-03-01,,Storm Hardening
+CP-2024-0012,7ZM-832 Storm Hardening Phase 1,7ZM-832,7ZM,Upgrade,680000,650000,Completed,2024-02-01,2024-07-15,Storm Hardening
+CP-2024-0018,7ZM Station Capacity Expansion,7ZM-832,7ZM,New Construction,2100000,1850000,In Progress,2024-06-01,2025-06-30,Capacity
+CP-2024-0025,6HL-815 Transformer Replacement,6HL-815,6HL,Replacement,320000,310000,Completed,2024-03-15,2024-06-30,Reliability
+CP-2024-0031,Mapleton Area Reliability Program,7ZM-832,7ZM,Upgrade,950000,0,Planned,2025-04-01,,Reliability
+CP-2023-0042,East Meadow Feeder Upgrade,4AH-344,4AH,Upgrade,780000,780000,Completed,2023-05-01,2023-12-15,Reliability
+CP-2024-0055,6UL-856 Animal Guard Installation,6UL-856,6UL,Upgrade,125000,0,Planned,2025-02-01,,Reliability
+CP-2023-0067,5M-107 Secondary Network Upgrade,5M-107,5M,Upgrade,280000,275000,Completed,2023-09-01,2024-02-28,Reliability
+CP-2024-0072,Riverside Substation Modernization,5U-8K6,5U,Upgrade,3500000,1200000,In Progress,2024-01-01,2025-12-31,Capacity
+CP-2023-0088,7EM-821 Cable Testing Program,7EM-821,7EM,Upgrade,95000,95000,Completed,2023-07-01,2023-09-30,Reliability
+CP-2024-0091,6RL-954 Planned Maintenance,,6RL,Upgrade,180000,0,Planned,2025-05-01,,Reliability
+CP-2024-0112,5GK-224 Service Restoration Improvement,5GK-224,5GK,Upgrade,210000,0,Planned,2025-03-15,,Reliability

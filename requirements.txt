@@ -1,0 +1,26 @@
+# GitHub Copilot SDK
+github-copilot-sdk>=0.1.0
+
+# Email parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Microsoft Graph API
+azure-identity>=1.15.0
+msgraph-sdk>=1.0.0
+
+# Data processing
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# Fabric/OneLake integration
+azure-storage-file-datalake>=12.14.0
+deltalake>=0.15.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
